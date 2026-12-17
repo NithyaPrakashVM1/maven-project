@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/Poorvika2006/maven-project.git',
+                    url: 'https://github.com/bhatpoorvi1-cmd/maven-project.git',
                     credentialsId: 'github-token'
             }
         }
